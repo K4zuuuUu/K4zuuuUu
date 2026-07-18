@@ -1,4 +1,5 @@
-## Hi there 👋
+## <img width="672" height="313" alt="WhatsApp Image 2026-07-18 at 6 51 45 PM" src="https://github.com/user-attachments/assets/50e4446e-884e-4719-9199-58e5956fa819" />
+
 
 <!--
 **K4zuuuUu/K4zuuuUu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

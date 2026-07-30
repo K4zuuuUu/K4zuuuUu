@@ -1,6 +1,7 @@
-## <img width="672" height="313" alt="WhatsApp Image 2026-07-18 at 6 51 45 PM" src="https://github.com/user-attachments/assets/50e4446e-884e-4719-9199-58e5956fa819" />
+<img width="736" height="736" alt="WhatsApp Image 2026-07-18 at 6 51 54 PM (1)" src="https://github.com/user-attachments/assets/e266f597-c7e8-45a2-a6d6-aa092073d050" />
+"I would be happy if I could thank you for always making me smile."
 "I want to help you bloom into a beautiful flower!"
-
+I LOVE HAJISORA
 <!--
 **K4zuuuUu/K4zuuuUu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

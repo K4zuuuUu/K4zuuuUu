@@ -1,4 +1,5 @@
-<img width="736" height="736" alt="WhatsApp Image 2026-07-18 at 6 51 54 PM (1)" src="https://github.com/user-attachments/assets/e266f597-c7e8-45a2-a6d6-aa092073d050" />
+<img width="672" height="313" alt="WhatsApp Image 2026-07-31 at 12 32 21 AM" src="https://github.com/user-attachments/assets/10c0de3a-b3ac-4ce8-9642-b6840ae4ce6d" />
+
 "I would be happy if I could thank you for always making me smile."
 "I want to help you bloom into a beautiful flower!"
 I LOVE HAJISORA
